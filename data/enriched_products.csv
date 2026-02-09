@@ -1,0 +1,6 @@
+product_id,product_name,category,brand,description,price,Color,Size,Material,Quality_Score,Quality_Status
+101,Cotton T-Shirt,Clothing,ABC,Blue cotton t-shirt size M,599,Blue,M,cotton,100,Good
+102,Running Shoes,Shoes,XYZ,Black sports shoes size 9,2499,Black,,,90,Good
+103,Women Kurti,Clothing,Unknown,Red kurti made of silk size L,1299,Red,L,silk,90,Good
+104,Laptop Backpack,Bags,ABC,Grey backpack with laptop compartment,1999,Grey,,,90,Good
+105,Formal Shirt,Clothing,ABC,White shirt cotton size XL,0,White,XL,cotton,70,Good
